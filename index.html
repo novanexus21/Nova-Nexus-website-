@@ -1,16 +1,186 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Nova Nexus</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Nexus | Explore Beyond</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#050817;
+ color:#fff;
+ font-family:Arial,sans-serif;
+ line-height:1.6;
+}
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 7%;
+ border-bottom:1px solid #172443;
+ background:#080d20;
+}
+.logo{font-size:24px;font-weight:800;color:#48dfff}
+.logo span{color:#a477ff}
+nav a{
+ color:#c6d2e9;
+ text-decoration:none;
+ margin-left:18px;
+ font-size:13px;
+}
+.hero{
+ min-height:510px;
+ padding:100px 8%;
+ text-align:center;
+ background:
+ radial-gradient(ellipse at 50% 40%,#172c62 0%,#10152f 35%,#050817 75%);
+}
+.tag{
+ color:#50dfff;
+ letter-spacing:3px;
+ font-size:12px;
+}
+.hero h1{
+ font-size:clamp(42px,8vw,76px);
+ line-height:1.1;
+ margin:22px 0;
+}
+.hero h1 span{
+ color:#57dfff;
+ text-shadow:0 0 25px #1679ff;
+}
+.hero p{
+ max-width:620px;
+ margin:0 auto 30px;
+ color:#b6c5df;
+}
+.btn{
+ display:inline-block;
+ padding:13px 25px;
+ background:linear-gradient(90deg,#087fff,#884bff);
+ color:white;
+ text-decoration:none;
+ border-radius:7px;
+ font-weight:bold;
+}
+section{padding:65px 8%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:30px}
+.section-title p{color:#94a6c5;margin-top:8px}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:linear-gradient(145deg,#121e3c,#0a1023);
+ border:1px solid #24375d;
+ border-radius:14px;
+ padding:27px;
+ transition:.3s;
+}
+.card:hover{
+ transform:translateY(-6px);
+ border-color:#55dfff;
+ box-shadow:0 0 25px #1679ff30;
+}
+.card .icon{font-size:35px}
+.card h3{margin:15px 0 8px;color:#63dfff}
+.card p{color:#aab9d3;font-size:14px}
+.about{
+ text-align:center;
+ background:#0a1022;
+}
+.about p{
+ max-width:650px;
+ margin:15px auto;
+ color:#aab9d3;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ border-top:1px solid #20304d;
+ color:#8193b2;
+ font-size:13px;
+}
+@media(max-width:600px){
+ header{padding:17px 5%;flex-wrap:wrap;gap:12px}
+ nav{width:100%;display:flex;justify-content:space-between}
+ nav a{margin:0;font-size:12px}
+ .hero{padding:85px 6%}
+ section{padding:55px 6%}
+}
+</style>
 </head>
 <body>
 
-    <h1>Welcome to Nova Nexus!</h1>
+<header>
+ <div class="logo">NOVA <span>NEXUS.</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#discover">Discover</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
 
-    <h2>Explore Science & Technology</h2>
+<main>
+<section class="hero" id="home">
+ <div class="tag">SCIENCE • TECHNOLOGY • SPACE</div>
+ <h1>Explore Beyond<br><span>Imagination.</span></h1>
+ <p>
+ Discover the mysteries of our universe,
+ extraordinary scientific breakthroughs
+ and technologies shaping tomorrow.
+ </p>
+ <a href="#discover" class="btn">Start Exploring ↗</a>
+</section>
 
-    <p>Discover the mysteries of space,
-    science and future technology.</p>
+<section id="discover">
+ <div class="section-title">
+  <div class="tag">THE WORLD OF TOMORROW</div>
+  <h2>Explore The Unknown</h2>
+  <p>Knowledge beyond the boundaries.</p>
+ </div>
+
+ <div class="cards">
+  <div class="card">
+   <div class="icon">🌌</div>
+   <h3>Space & Universe</h3>
+   <p>Explore galaxies, black holes, distant planets and the mysteries of our cosmos.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🔬</div>
+   <h3>Science Discoveries</h3>
+   <p>Discover fascinating experiments, biology, physics and groundbreaking research.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🤖</div>
+   <h3>Artificial Intelligence</h3>
+   <p>Explore AI, robotics and technologies transforming the future of humanity.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🧬</div>
+   <h3>Future Technology</h3>
+   <p>Discover genetics, innovation and the next generation of technology.</p>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="tag">ABOUT NOVA NEXUS</div>
+ <h2>Curiosity Has No Limits.</h2>
+ <p>
+ Nova Nexus is a journey into science, technology,
+ space and the extraordinary discoveries that
+ change how we understand our world.
+ </p>
+</section>
+</main>
+
+<footer>
+ © 2026 Nova Nexus. Explore Beyond Imagination.
+</footer>
 
 </body>
 </html>
