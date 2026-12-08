@@ -4,183 +4,289 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nova Nexus | Explore Beyond</title>
+<meta name="theme-color" content="#070b18">
+<title>Nova Nexus | Explore Beyond Imagination</title>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
- background:#050817;
- color:#fff;
+ background:#070b18;
+ color:#f5f7ff;
  font-family:Arial,sans-serif;
  line-height:1.6;
 }
+:root{
+ --blue:#48dcff;
+ --purple:#a477ff;
+ --muted:#aab8d2;
+ --panel:#111c34;
+}
+a{text-decoration:none;color:inherit}
+
 header{
- display:flex;
- justify-content:space-between;
- align-items:center;
- padding:20px 7%;
- border-bottom:1px solid #172443;
+ position:sticky;top:0;z-index:10;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:15px;
+ padding:17px 7%;
  background:#080d20;
+ border-bottom:1px solid #263858;
 }
-.logo{font-size:24px;font-weight:800;color:#48dfff}
-.logo span{color:#a477ff}
-nav a{
- color:#c6d2e9;
- text-decoration:none;
- margin-left:18px;
- font-size:13px;
-}
+.logo{font-size:23px;font-weight:900;color:var(--blue)}
+.logo span{color:var(--purple)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:13px;color:#d1d9e9}
+nav a:hover{color:var(--blue)}
+
 .hero{
- min-height:510px;
- padding:100px 8%;
- text-align:center;
+ min-height:560px;
+ display:flex;align-items:center;
+ justify-content:center;text-align:center;
+ padding:85px 7%;
  background:
- radial-gradient(ellipse at 50% 40%,#172c62 0%,#10152f 35%,#050817 75%);
+ radial-gradient(ellipse at center,#203c75 0%,#111a38 40%,#070b18 78%);
+ position:relative;overflow:hidden;
 }
+.hero-content{position:relative;z-index:1}
 .tag{
- color:#50dfff;
- letter-spacing:3px;
- font-size:12px;
+ color:var(--blue);font-size:12px;
+ letter-spacing:3px;font-weight:bold;
 }
 .hero h1{
- font-size:clamp(42px,8vw,76px);
- line-height:1.1;
- margin:22px 0;
+ font-size:clamp(42px,8vw,78px);
+ line-height:1.15;margin:22px 0;
 }
 .hero h1 span{
- color:#57dfff;
- text-shadow:0 0 25px #1679ff;
+ color:var(--blue);
+ text-shadow:0 0 30px #238bff;
 }
 .hero p{
- max-width:620px;
- margin:0 auto 30px;
- color:#b6c5df;
+ color:#c1cce0;max-width:650px;
+ margin:0 auto 28px;font-size:15px;
 }
 .btn{
- display:inline-block;
- padding:13px 25px;
- background:linear-gradient(90deg,#087fff,#884bff);
- color:white;
- text-decoration:none;
- border-radius:7px;
+ display:inline-block;padding:13px 25px;
+ background:linear-gradient(100deg,#087fff,#874bff);
+ color:white;border-radius:8px;
  font-weight:bold;
 }
-section{padding:65px 8%}
+.btn:hover{box-shadow:0 0 25px #398bff80}
+
+section{padding:70px 7%}
 .section-title{text-align:center;margin-bottom:35px}
-.section-title h2{font-size:30px}
-.section-title p{color:#94a6c5;margin-top:8px}
+.section-title h2{font-size:31px;margin:8px 0}
+.section-title p{color:var(--muted)}
+
+.search{
+ display:block;width:100%;max-width:500px;
+ margin:0 auto 30px;padding:14px 18px;
+ background:#111c34;color:white;
+ border:1px solid #304466;border-radius:9px;
+ outline:none;
+}
+.search:focus{border-color:var(--blue)}
+
 .cards{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
  gap:20px;
 }
 .card{
- background:linear-gradient(145deg,#121e3c,#0a1023);
- border:1px solid #24375d;
- border-radius:14px;
- padding:27px;
+ background:linear-gradient(145deg,#172541,#0c1428);
+ border:1px solid #293d60;
+ border-radius:14px;padding:25px;
  transition:.3s;
 }
 .card:hover{
  transform:translateY(-6px);
- border-color:#55dfff;
- box-shadow:0 0 25px #1679ff30;
+ border-color:var(--blue);
+ box-shadow:0 0 25px #168bff30;
 }
-.card .icon{font-size:35px}
-.card h3{margin:15px 0 8px;color:#63dfff}
-.card p{color:#aab9d3;font-size:14px}
-.about{
+.card-icon{font-size:42px}
+.card h3{color:var(--blue);margin:12px 0 8px}
+.card p{color:var(--muted);font-size:14px}
+.card small{display:block;color:var(--purple);margin-top:14px}
+
+.featured{
  text-align:center;
- background:#0a1022;
+ background:radial-gradient(ellipse at center,#172c54,#070b18 75%);
+}
+.featured h2{font-size:30px;margin:12px 0}
+.featured p{
+ color:var(--muted);max-width:650px;
+ margin:0 auto 22px;
+}
+.feature-icon{font-size:85px;margin-bottom:10px}
+
+.about{
+ text-align:center;background:#0c1428;
 }
 .about p{
- max-width:650px;
- margin:15px auto;
- color:#aab9d3;
+ max-width:700px;margin:15px auto;color:var(--muted);
 }
 footer{
- text-align:center;
- padding:25px;
- border-top:1px solid #20304d;
- color:#8193b2;
- font-size:13px;
+ text-align:center;padding:30px 15px;
+ border-top:1px solid #263858;
+ color:#899bb9;font-size:13px;
 }
+footer span{color:var(--blue)}
+#noResults{
+ display:none;text-align:center;
+ color:var(--muted);padding:25px;
+}
+
 @media(max-width:600px){
- header{padding:17px 5%;flex-wrap:wrap;gap:12px}
- nav{width:100%;display:flex;justify-content:space-between}
- nav a{margin:0;font-size:12px}
- .hero{padding:85px 6%}
- section{padding:55px 6%}
+ header{padding:14px 5%}
+ nav{width:100%;justify-content:space-between;gap:8px}
+ nav a{font-size:12px}
+ .hero{min-height:490px;padding:70px 6%}
+ section{padding:55px 5%}
+ .section-title h2{font-size:26px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">NOVA <span>NEXUS.</span></div>
+ <a href="#home" class="logo">NOVA <span>NEXUS.</span></a>
  <nav>
   <a href="#home">Home</a>
-  <a href="#discover">Discover</a>
+  <a href="#space">Space</a>
+  <a href="#science">Science</a>
+  <a href="#technology">Technology</a>
   <a href="#about">About</a>
  </nav>
 </header>
 
 <main>
+
 <section class="hero" id="home">
- <div class="tag">SCIENCE • TECHNOLOGY • SPACE</div>
- <h1>Explore Beyond<br><span>Imagination.</span></h1>
- <p>
- Discover the mysteries of our universe,
- extraordinary scientific breakthroughs
- and technologies shaping tomorrow.
- </p>
- <a href="#discover" class="btn">Start Exploring ↗</a>
+ <div class="hero-content">
+  <div class="tag">SCIENCE • SPACE • TECHNOLOGY</div>
+  <h1>Explore Beyond<br><span>Imagination.</span></h1>
+  <p>
+   Discover the mysteries of the universe, incredible
+   scientific breakthroughs and technologies shaping tomorrow.
+   <br><br>
+   विज्ञान, अंतरिक्ष और तकनीक की अद्भुत दुनिया में आपका स्वागत है।
+  </p>
+  <a class="btn" href="#discover">START EXPLORING ↗</a>
+ </div>
 </section>
 
 <section id="discover">
  <div class="section-title">
   <div class="tag">THE WORLD OF TOMORROW</div>
   <h2>Explore The Unknown</h2>
-  <p>Knowledge beyond the boundaries.</p>
+  <p>Knowledge beyond boundaries | ज्ञान की कोई सीमा नहीं</p>
  </div>
 
- <div class="cards">
-  <div class="card">
-   <div class="icon">🌌</div>
+ <input class="search" id="search"
+ type="search" placeholder="Search Space, Science, AI...">
+
+ <div class="cards" id="allCards">
+
+  <article class="card" id="space">
+   <div class="card-icon">🌌</div>
    <h3>Space & Universe</h3>
    <p>Explore galaxies, black holes, distant planets and the mysteries of our cosmos.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🔬</div>
+   <small>अंतरिक्ष और ब्रह्मांड</small>
+  </article>
+
+  <article class="card" id="science">
+   <div class="card-icon">🔬</div>
    <h3>Science Discoveries</h3>
    <p>Discover fascinating experiments, biology, physics and groundbreaking research.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🤖</div>
+   <small>विज्ञान की नई खोजें</small>
+  </article>
+
+  <article class="card" id="technology">
+   <div class="card-icon">🤖</div>
    <h3>Artificial Intelligence</h3>
    <p>Explore AI, robotics and technologies transforming the future of humanity.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🧬</div>
+   <small>कृत्रिम बुद्धिमत्ता</small>
+  </article>
+
+  <article class="card">
+   <div class="card-icon">🧬</div>
+   <h3>Biology & Genetics</h3>
+   <p>Discover DNA, evolution, mysterious organisms and the science of life.</p>
+   <small>जीवन और आनुवंशिकी</small>
+  </article>
+
+  <article class="card">
+   <div class="card-icon">🚀</div>
    <h3>Future Technology</h3>
-   <p>Discover genetics, innovation and the next generation of technology.</p>
-  </div>
+   <p>Explore space missions, futuristic inventions and human innovation.</p>
+   <small>भविष्य की तकनीक</small>
+  </article>
+
+  <article class="card">
+   <div class="card-icon">⚛️</div>
+   <h3>Physics & Quantum</h3>
+   <p>Understand the fundamental laws of nature and the quantum world.</p>
+   <small>भौतिक विज्ञान की दुनिया</small>
+  </article>
+
  </div>
+
+ <p id="noResults">No matching topics found. कोई परिणाम नहीं मिला।</p>
 </section>
 
-<section class="about" id="about">
- <div class="tag">ABOUT NOVA NEXUS</div>
+<section class="featured">
+ <div class="feature-icon">🪐</div>
+ <div class="tag">LOOK BEYOND EARTH</div>
+ <h2>The Universe Is Waiting.</h2>
+ <p>
+ From distant galaxies to microscopic life,
+ every discovery opens a new door to knowledge.
+ हर खोज हमें एक नई दुनिया से परिचित कराती है।
+ </p>
+ <a href="#space" class="btn">EXPLORE SPACE ↗</a>
+</section>
+
+<section id="about" class="about">
+ <div class="tag">ABOUT OUR MISSION</div>
  <h2>Curiosity Has No Limits.</h2>
  <p>
- Nova Nexus is a journey into science, technology,
- space and the extraordinary discoveries that
- change how we understand our world.
+ Nova Nexus is a science and technology platform
+ dedicated to exploring space, discoveries,
+ innovation and the future of humanity.
+ <br><br>
+ हमारा उद्देश्य है विज्ञान और तकनीक की जटिल
+ दुनिया को आसान और रोचक भाषा में आप तक पहुँचाना।
  </p>
+ <a class="btn" href="#home">BACK TO TOP ↑</a>
 </section>
+
 </main>
 
 <footer>
- © 2026 Nova Nexus. Explore Beyond Imagination.
+ <strong><span>NOVA NEXUS.</span></strong>
+ <p>Explore Beyond Imagination.</p>
+ <p>Science • Technology • Space</p>
+ <p>© 2026 Nova Nexus. All Rights Reserved.</p>
 </footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll("#allCards .card");
+const noResults = document.getElementById("noResults");
+
+search.addEventListener("input",function(){
+ const query = this.value.toLowerCase().trim();
+ let visible = 0;
+
+ cards.forEach(function(card){
+  const match = card.textContent.toLowerCase().includes(query);
+  card.style.display = match ? "" : "none";
+  if(match) visible++;
+ });
+
+ noResults.style.display = visible ? "none" : "block";
+});
+</script>
 
 </body>
 </html>
